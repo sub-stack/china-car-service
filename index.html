@@ -26,6 +26,11 @@
     <!-- Phosphor Icons (for modern, clean iconography) -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
     <!-- Tailwind Config for Brand Colors -->
     <script>
       tailwind.config = {
@@ -114,7 +119,7 @@
             <div
               class="w-14 h-auto bg-brand-blue rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-lg group-hover:scale-105 transition"
             >
-              <img src="public/img/logo.png" alt="logo" class="">
+              <img src="public/img/logo.png" alt="logo" class="" />
             </div>
             <span class="font-bold text-2xl tracking-tight text-brand-dark"
               >安心出行</span
@@ -147,13 +152,13 @@
               <a
                 href="https://wa.me/85212345678"
                 target="_blank"
-                class="text-green-500 hover:text-green-600 text-2xl"
-                ><i class="ph-fill ph-facebook-logo"></i
+                class="text-brand-blue hover:text-green-600 text-2xl"
+                ><i class="fa-brands fa-facebook"></i
               ></a>
               <a
                 href="#contact"
-                class="text-green-600 hover:text-green-700 text-2xl"
-                ><i class="ph-fill ph-instagram-logo"></i
+                class="text-brand-blue hover:text-green-600 text-2xl"
+                ><i class="fa-brands fa-instagram"></i
               ></a>
             </div>
             <a
@@ -211,109 +216,80 @@
     </nav>
 
     <!-- Hero Section -->
+    <!-- Hero Section -->
     <header
       id="hero"
-      class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 min-h-[70%] flex flex-col justify-center overflow-hidden bg-gradient-to-b from-brand-sky to-white"
+      class="relative pt-24 pb-16 sm:pt-28 sm:pb-20 lg:pt-48 lg:pb-32 min-h-[72vh] sm:min-h-[78vh] lg:min-h-[70vh] flex flex-col justify-center overflow-hidden bg-gradient-to-b from-brand-sky to-white"
     >
+      <!-- Background -->
+      <div class="absolute inset-0 z-0">
+        <div
+          class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style="background-image: url(&quot;public/img/cityscape.png&quot;)"
+        ></div>
+
+        <div class="absolute inset-0 bg-white/34 sm:bg-white/30"></div>
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-white/28 via-white/10 to-transparent"
+        ></div>
+      </div>
+
       <!-- Hero Content -->
       <div
-        class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center justify-center text-center""
+        class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center justify-center text-center -translate-y-3 sm:translate-y-0"
       >
         <div
-          class="max-w-3xl mx-auto"
+          class="max-w-[320px] sm:max-w-2xl lg:max-w-3xl mx-auto rounded-[28px] sm:rounded-3xl px-4 py-5 sm:px-8 sm:py-10 bg-white/14 sm:bg-white/18 backdrop-blur-md border border-white/25 shadow-[0_10px_30px_rgba(0,0,0,0.08)]"
         >
-          <!-- H1: Core Entity Optimization -->
           <h1
-            class="text-4xl sm:text-5xl lg:text-6xl font-bold text-brand-dark leading-tight mb-6 drop-shadow-sm"
+            class="text-[26px] leading-[1.15] sm:text-5xl lg:text-6xl font-bold text-brand-dark mb-3 sm:mb-5 [text-shadow:0_2px_10px_rgba(255,255,255,0.22)]"
           >
             <span class="block">安心出行</span>
-            <span class="block text-brand-blue mt-2">跨境接送更方便</span>
+            <span class="block text-brand-blue mt-1 sm:mt-2"
+              >跨境接送更方便</span
+            >
           </h1>
-          <p class="text-lg sm:text-xl text-brand-gray mb-8 leading-relaxed">
-            香港、深圳、澳門，點對點直達接送。<br class="hidden sm:block" />
+
+          <p
+            class="text-[14px] leading-7 sm:text-lg lg:text-xl text-slate-700 font-medium mb-5 sm:mb-8 [text-shadow:0_1px_8px_rgba(255,255,255,0.3)]"
+          >
+            香港、深圳、澳門，點對點直達接送。<br />
             機場接送、中港專車、團體大巴服務，一站式快捷查詢。
           </p>
+
           <div
-            class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4"
+            class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4"
           >
-            <a
+            <!-- <a
               href="#contact"
-              class="w-4/6 sm:w-auto bg-brand-blue text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center justify-center gap-2"
+              class="w-[185px] sm:w-auto min-h-[52px] sm:min-h-0 bg-brand-blue text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-[16px] sm:text-lg hover:bg-blue-700 transition shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center justify-center gap-2"
             >
-              <i class="ph ph-magnifying-glass"></i> 立即查詢報價
-            </a>
+              <i class="ph ph-magnifying-glass text-lg"></i>
+              <span>立即查詢報價</span>
+            </a> -->
+
             <a
               href="https://wa.me/85212345678"
               target="_blank"
-              class="w-4/6 sm:w-auto bg-white text-green-600 border border-gray-200 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition shadow hover:shadow-md flex items-center justify-center gap-2"
+              class="w-[185px] sm:w-auto min-h-[52px] sm:min-h-0 bg-white text-green-600 border border-gray-200 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-[16px] sm:text-lg hover:bg-gray-50 transition shadow hover:shadow-md flex items-center justify-center gap-2"
             >
-              <i class="ph-fill ph-fb-logo"></i> WhatsApp 聯絡
+              <i class="ph-fill ph-whatsapp-logo text-lg"></i>
+              <span>WhatsApp 查詢報價</span>
             </a>
           </div>
         </div>
-
-        <!-- Floating Billboard (Hero Interaction) -->
-        <!-- <div
-          class="hidden lg:flex lg:w-2/5 justify-end perspective-1000 mt-12 lg:mt-0"
-        >
-          <div
-            class="bg-white/90 backdrop-blur-sm p-6 rounded-2xl shadow-2xl border border-white/50 w-80 animate-float transform rotate-y-[-10deg]"
-          >
-            <div class="flex items-center gap-3 mb-4">
-              <div class="bg-brand-gold text-white p-2 rounded-lg">
-                <i class="ph ph-shield-check text-xl"></i>
-              </div>
-              <h3 class="font-bold text-lg">今日服務狀態</h3>
-            </div>
-            <ul class="space-y-3">
-              <li
-                class="flex items-center justify-between border-b border-gray-100 pb-2"
-              >
-                <span class="text-brand-gray">中港車接送</span>
-                <span class="text-green-500 font-medium flex items-center gap-1"
-                  ><i class="ph-fill ph-check-circle"></i> 運作正常</span
-                >
-              </li>
-              <li
-                class="flex items-center justify-between border-b border-gray-100 pb-2"
-              >
-                <span class="text-brand-gray">機場專車</span>
-                <span class="text-green-500 font-medium flex items-center gap-1"
-                  ><i class="ph-fill ph-check-circle"></i> 運作正常</span
-                >
-              </li>
-              <li class="flex items-center justify-between">
-                <span class="text-brand-gray">大巴包車</span>
-                <span class="text-brand-blue font-medium text-sm"
-                  >歡迎預約</span
-                >
-              </li>
-            </ul>
-          </div>
-        </div> -->
       </div>
 
-      <!-- Cityscape & Road Scene -->
+      <!-- Road + bottom scene -->
       <div
-        class="absolute bottom-0 left-0 w-full h-[300px] pointer-events-none z-10 flex flex-col justify-end"
+        class="absolute bottom-0 left-0 w-full h-full pointer-events-none z-10 flex flex-col justify-end"
       >
-        <!-- City Skyline (Loaded as external transparent image representing HK/SZ) -->
-        <div
-          class="skyline-layer w-full h-full bg-bottom bg-repeat-x opacity-80"
-          style="
-            background-image: url(public/img/cityscape.png);
-            background-size: 80% 100%;
-          "
-        ></div>
-
-        <!-- Road System -->
         <div
           id="road-system"
-          class="relative w-full h-24 bg-gray-800 border-t-4 border-gray-400 flex flex-col justify-center shadow-[inset_0_10px_20px_rgba(0,0,0,0.5)]"
+          class="relative w-full h-20 sm:h-24 bg-gray-800 border-t-4 border-gray-400 flex flex-col justify-center shadow-[inset_0_10px_20px_rgba(0,0,0,0.5)]"
         >
-          <!-- Dashed Lane Divider -->
           <div
-            class="w-full h-1 border-t-4 border-dashed border-gray-400 absolute top-1/2 transform -translate-y-1/2 opacity-50"
+            class="w-full h-1 border-t-4 border-dashed border-gray-400 absolute top-1/2 -translate-y-1/2 opacity-50"
           ></div>
         </div>
       </div>
@@ -321,7 +297,9 @@
 
     <!-- Services Section -->
     <section id="services" class="py-24 bg-white relative z-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        class="bg-gray-50 rounded-lg max-w-7xl mx-auto px-8 sm:px-6 lg:px-8 py-12"
+      >
         <div class="text-center max-w-3xl mx-auto mb-16">
           <!-- H2: Sub-Entity -->
           <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark mb-6">
@@ -473,62 +451,48 @@
     >
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 text-center">
         <h2 class="text-sm font-bold tracking-widest text-brand-gray uppercase">
-          長期合作企業信任背書
+          長期合作客戶
         </h2>
       </div>
-      <!-- Infinite Marquee -->
-      <div class="flex justify-content overflow-hidden relative w-full">
-        <div class="flex justify-center">
-          <div
-            class="flex whitespace-nowrap animate-[marquee_25s_linear_infinite]"
-          >
-            <!-- Duplicated sets for infinite effect -->
-            <div class="flex items-center gap-12 px-6">
-              <!-- <img
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Disney_wordmark.svg/512px-Disney_wordmark.svg.png"
-              alt="Client Logo 1"
+
+      <div class="client-marquee">
+        <div class="client-marquee-track">
+          <!-- Group 1 -->
+          <div class="client-marquee-group">
+            <img
+              src="public/img/google.svg"
+              alt="Google"
               class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-            /> -->
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
-                alt="Client Logo 2"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/512px-IBM_logo.svg.png"
-                alt="Client Logo 3"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
-                alt="Client Logo 4"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
-                alt="Client Logo 5"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
-                alt="Client Logo 6"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
-                alt="Client Logo 2"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              />
-               <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
-                alt="Client Logo 2"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              /> <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
-                alt="Client Logo 2"
-                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
-              />
-            </div>
+            />
+            <img
+              src="public/img/ibm.svg"
+              alt="IBM"
+              class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+            />
+            <img
+              src="public/img/toyota.png"
+              alt="Toyota"
+              class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+            />
+          </div>
+
+          <!-- Group 2: exact duplicate -->
+          <div class="client-marquee-group" aria-hidden="true">
+            <img
+              src="public/img/google.svg"
+              alt="Google"
+              class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+            />
+            <img
+              src="public/img/ibm.svg"
+              alt="IBM"
+              class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+            />
+            <img
+              src="public/img/toyota.png"
+              alt="Toyota"
+              class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+            />
           </div>
         </div>
       </div>
@@ -929,7 +893,11 @@
           <div
             class="w-8 h-8 bg-brand-blue rounded-lg flex items-center justify-center text-white font-bold shadow-lg"
           >
-              <img src="public/img/logo.png" alt="logo" class="w-[60px] h-[60pxobject-fit">
+            <img
+              src="public/img/logo.png"
+              alt="logo"
+              class="w-[60px] h-[60pxobject-fit"
+            />
           </div>
           <span class="font-bold text-xl tracking-tight">安心出行</span>
         </div>
@@ -939,10 +907,10 @@
         </p>
         <div class="flex gap-4 text-gray-400">
           <a href="#" class="hover:text-white transition text-xl"
-            ><i class="ph-fill ph-facebook-logo"></i
+            ><i class="fa-brands fa-facebook"></i
           ></a>
           <a href="#" class="hover:text-white transition text-xl"
-            ><i class="ph-fill ph-instagram-logo"></i
+            ><i class="fa-brands fa-instagram"></i
           ></a>
         </div>
       </div>

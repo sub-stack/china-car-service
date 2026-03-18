@@ -38,7 +38,7 @@ $(document).ready(function () {
   const roadSystem = $("#road-system");
 
   // 可靠的透明車 SVG (securely simulating PNG requirements without external dependencies)
-  const carSVGLeft = `public/img/porsche-right.png`;
+  const carSVGLeft = `public/img/black-car-left.png`;
   const carSVGRight = `public/img/porsche-right.png`;
   function spawnVehicle() {
     // Determine logic
@@ -73,8 +73,7 @@ $(document).ready(function () {
   }
 
   // 啟動交通迴圈
-  setInterval(spawnVehicle, 3500);
+  setInterval(spawnVehicle, 5500);
   // 產生初始車輛
-  setTimeout(spawnVehicle, 50);
-  setTimeout(spawnVehicle, 1500);
+  setTimeout(spawnVehicle, 250);
 });
