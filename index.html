@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-HK" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>安心出行 - 香港、深圳、澳門跨境接送更方便</title>
+    <meta
+      name="description"
+      content="安心出行提供專業的粵港澳跨境接送服務。私人包車、機場接送、中港車及大巴接送。明碼實價，點對點直達，歡迎即時查詢。"
+    />
+
+    <!-- SEO & AEO Meta Tags -->
+    <meta property="og:title" content="安心出行 - 香港跨境接送專家" />
+    <meta
+      property="og:description"
+      content="專注於香港、深圳、澳門的跨境專車與大巴接送服務，讓您的出行安心、可靠、靈活。"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- jQuery 3.7+ -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Phosphor Icons (for modern, clean iconography) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind Config for Brand Colors -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                blue: "#2D6CDF",
+                dark: "#1F2937",
+                gray: "#6B7A90",
+                sky: "#EAF4FF",
+                gold: "#F5B942",
+              },
+            },
+            fontFamily: {
+              sans: [
+                '"PingFang TC"',
+                '"Noto Sans TC"',
+                '"Microsoft JhengHei"',
+                "sans-serif",
+              ],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Structured Data for Answer Engines (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://anxinchuxing.hk/#organization",
+            "name": "安心出行",
+            "image": "https://anxinchuxing.hk/logo.png",
+            "url": "https://anxinchuxing.hk",
+            "telephone": "+852 1234 5678",
+            "priceRange": "$$$",
+            "description": "安心出行提供專業的粵港澳跨境接送服務，包括中港車、機場接送與大巴包車。",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Hong Kong",
+              "addressCountry": "HK"
+            },
+            "areaServed": ["Hong Kong", "Shenzhen", "Macau", "Guangdong"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "安心出行提供哪些地區的接送服務？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "我們主要提供香港往返深圳、澳門及廣東省各主要城市的點對點接送服務。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "是否可以安排大型團體的大巴接送？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "可以，我們備有多種座位數量的大巴，專為企業活動、旅行團及大型家族出行提供跨境大巴接送服務。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="font-sans text-brand-dark bg-white antialiased">
+    <!-- Sticky Glass Header -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 glass-header transition-all duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-2 group">
+            <div
+              class="w-14 h-auto bg-brand-blue rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-lg group-hover:scale-105 transition"
+            >
+              <img src="public/img/logo.png" alt="logo" class="">
+            </div>
+            <span class="font-bold text-2xl tracking-tight text-brand-dark"
+              >安心出行</span
+            >
+          </a>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="#services"
+              class="text-brand-gray hover:text-brand-blue font-medium transition"
+              >服務範圍</a
+            >
+            <a
+              href="#about"
+              class="text-brand-gray hover:text-brand-blue font-medium transition"
+              >關於我們</a
+            >
+            <a
+              href="#testimonials"
+              class="text-brand-gray hover:text-brand-blue font-medium transition"
+              >客戶評價</a
+            >
+            <a
+              href="#faq"
+              class="text-brand-gray hover:text-brand-blue font-medium transition"
+              >常見問題</a
+            >
+            <div class="flex items-center gap-3 border-l pl-6 border-gray-200">
+              <a
+                href="https://wa.me/85212345678"
+                target="_blank"
+                class="text-green-500 hover:text-green-600 text-2xl"
+                ><i class="ph-fill ph-facebook-logo"></i
+              ></a>
+              <a
+                href="#contact"
+                class="text-green-600 hover:text-green-700 text-2xl"
+                ><i class="ph-fill ph-instagram-logo"></i
+              ></a>
+            </div>
+            <a
+              href="#contact"
+              class="bg-brand-blue text-white px-6 py-2.5 rounded-full font-medium hover:bg-blue-700 transition shadow-md hover:shadow-lg"
+              >立即查詢</a
+            >
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <div class="md:hidden flex items-center">
+            <button
+              id="mobile-menu-btn"
+              class="text-brand-dark text-3xl focus:outline-none"
+            >
+              <i class="ph ph-list"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Panel -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl"
+      >
+        <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
+          <a
+            href="#services"
+            class="mobile-link block px-3 py-3 text-base font-medium text-brand-dark hover:bg-brand-sky rounded-md"
+            >服務範圍</a
+          >
+          <a
+            href="#about"
+            class="mobile-link block px-3 py-3 text-base font-medium text-brand-dark hover:bg-brand-sky rounded-md"
+            >關於我們</a
+          >
+          <a
+            href="#testimonials"
+            class="mobile-link block px-3 py-3 text-base font-medium text-brand-dark hover:bg-brand-sky rounded-md"
+            >客戶評價</a
+          >
+          <a
+            href="#contact"
+            class="mobile-link block px-3 py-3 text-base font-medium text-brand-dark hover:bg-brand-sky rounded-md"
+            >聯絡我們</a
+          >
+          <a
+            href="#contact"
+            class="mt-4 w-full text-center bg-brand-blue text-white px-6 py-3 rounded-full font-medium hover:bg-blue-700 transition shadow-md"
+            >立即查詢</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header
+      id="hero"
+      class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 min-h-[70%] flex flex-col justify-center overflow-hidden bg-gradient-to-b from-brand-sky to-white"
+    >
+      <!-- Hero Content -->
+      <div
+        class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center justify-center text-center""
+      >
+        <div
+          class="max-w-3xl mx-auto"
+        >
+          <!-- H1: Core Entity Optimization -->
+          <h1
+            class="text-4xl sm:text-5xl lg:text-6xl font-bold text-brand-dark leading-tight mb-6 drop-shadow-sm"
+          >
+            <span class="block">安心出行</span>
+            <span class="block text-brand-blue mt-2">跨境接送更方便</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-brand-gray mb-8 leading-relaxed">
+            香港、深圳、澳門，點對點直達接送。<br class="hidden sm:block" />
+            機場接送、中港專車、團體大巴服務，一站式快捷查詢。
+          </p>
+          <div
+            class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4"
+          >
+            <a
+              href="#contact"
+              class="w-4/6 sm:w-auto bg-brand-blue text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center justify-center gap-2"
+            >
+              <i class="ph ph-magnifying-glass"></i> 立即查詢報價
+            </a>
+            <a
+              href="https://wa.me/85212345678"
+              target="_blank"
+              class="w-4/6 sm:w-auto bg-white text-green-600 border border-gray-200 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition shadow hover:shadow-md flex items-center justify-center gap-2"
+            >
+              <i class="ph-fill ph-fb-logo"></i> WhatsApp 聯絡
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Billboard (Hero Interaction) -->
+        <!-- <div
+          class="hidden lg:flex lg:w-2/5 justify-end perspective-1000 mt-12 lg:mt-0"
+        >
+          <div
+            class="bg-white/90 backdrop-blur-sm p-6 rounded-2xl shadow-2xl border border-white/50 w-80 animate-float transform rotate-y-[-10deg]"
+          >
+            <div class="flex items-center gap-3 mb-4">
+              <div class="bg-brand-gold text-white p-2 rounded-lg">
+                <i class="ph ph-shield-check text-xl"></i>
+              </div>
+              <h3 class="font-bold text-lg">今日服務狀態</h3>
+            </div>
+            <ul class="space-y-3">
+              <li
+                class="flex items-center justify-between border-b border-gray-100 pb-2"
+              >
+                <span class="text-brand-gray">中港車接送</span>
+                <span class="text-green-500 font-medium flex items-center gap-1"
+                  ><i class="ph-fill ph-check-circle"></i> 運作正常</span
+                >
+              </li>
+              <li
+                class="flex items-center justify-between border-b border-gray-100 pb-2"
+              >
+                <span class="text-brand-gray">機場專車</span>
+                <span class="text-green-500 font-medium flex items-center gap-1"
+                  ><i class="ph-fill ph-check-circle"></i> 運作正常</span
+                >
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="text-brand-gray">大巴包車</span>
+                <span class="text-brand-blue font-medium text-sm"
+                  >歡迎預約</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div> -->
+      </div>
+
+      <!-- Cityscape & Road Scene -->
+      <div
+        class="absolute bottom-0 left-0 w-full h-[300px] pointer-events-none z-10 flex flex-col justify-end"
+      >
+        <!-- City Skyline (Loaded as external transparent image representing HK/SZ) -->
+        <div
+          class="skyline-layer w-full h-full bg-bottom bg-repeat-x opacity-80"
+          style="
+            background-image: url(public/img/cityscape.png);
+            background-size: 80% 100%;
+          "
+        ></div>
+
+        <!-- Road System -->
+        <div
+          id="road-system"
+          class="relative w-full h-24 bg-gray-800 border-t-4 border-gray-400 flex flex-col justify-center shadow-[inset_0_10px_20px_rgba(0,0,0,0.5)]"
+        >
+          <!-- Dashed Lane Divider -->
+          <div
+            class="w-full h-1 border-t-4 border-dashed border-gray-400 absolute top-1/2 transform -translate-y-1/2 opacity-50"
+          ></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white relative z-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <!-- H2: Sub-Entity -->
+          <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark mb-6">
+            我們的跨境接送服務
+          </h2>
+          <!-- Direct Answer Pattern for AI Extraction -->
+          <p class="direct-answer text-left mx-auto max-w-2xl text-brand-gray">
+            安心出行提供全方位的跨境交通方案，包括私人包車、機場接送與大型團隊大巴接送。無論是香港往返深圳、澳門還是內地其他城市，我們都能為您安排最適合的專車，明碼實價，準時可靠。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Service Card 1 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 hover:shadow-xl hover:-translate-y-1 transition duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-brand-sky text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6"
+            >
+              <i class="ph-fill ph-car"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-brand-dark mb-4">私人包車</h3>
+            <p class="text-brand-gray mb-6 leading-relaxed">
+              提供點對點中港車接送服務，香港往返深圳、澳門及廣東省其他內地城市，專屬司機，私密舒適。
+            </p>
+            <ul class="space-y-2 mb-8">
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                商務出行首選
+              </li>
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                家庭旅遊包車
+              </li>
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                兩地牌專車直達
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 hover:shadow-xl hover:-translate-y-1 transition duration-300 relative overflow-hidden"
+          >
+            <div
+              class="absolute top-0 right-0 bg-brand-gold text-white text-xs font-bold px-3 py-1 rounded-bl-lg"
+            >
+              熱門
+            </div>
+            <div
+              class="w-14 h-14 bg-brand-sky text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6"
+            >
+              <i class="ph-fill ph-airplane-tilt"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-brand-dark mb-4">機場接送</h3>
+            <p class="text-brand-gray mb-6 leading-relaxed">
+              覆蓋香港國際機場、深圳寶安機場、廣州白雲機場及澳門國際機場。航班延誤免費等候，確保行程無憂。
+            </p>
+            <ul class="space-y-2 mb-8">
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                舉牌接機服務
+              </li>
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                協助搬運行李
+              </li>
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                24小時日夜服務
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 hover:shadow-xl hover:-translate-y-1 transition duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-brand-sky text-brand-blue rounded-xl flex items-center justify-center text-3xl mb-6"
+            >
+              <i class="ph-fill ph-bus"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-brand-dark mb-4">大巴接送</h3>
+            <p class="text-brand-gray mb-6 leading-relaxed">
+              專為企業活動、旅行團、大型會展及家族出行設計。提供多種座位數量的舒適跨境大巴，靈活調配。
+            </p>
+            <ul class="space-y-2 mb-8">
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                24/28/45座選擇
+              </li>
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                企業員工接送
+              </li>
+              <li class="flex items-center gap-2 text-sm text-brand-dark">
+                <i class="ph-fill ph-check-circle text-green-500"></i>
+                會議展覽統籌
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Price Guide (SEO optimized table snippet) -->
+        <div
+          class="mt-16 bg-gray-50 rounded-2xl p-8 max-w-4xl mx-auto text-center border border-gray-200"
+        >
+          <h4 class="text-xl font-bold text-brand-dark mb-4">
+            參考報價一覽 (Price List)
+          </h4>
+          <p class="text-brand-gray mb-6 text-sm">
+            實際價格可能因車型、時間及具體目的地有所調整，請聯絡客服獲取準確報價。
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+            <div class="bg-white p-4 rounded-lg shadow-sm">
+              <div class="font-bold text-brand-dark">香港 ⇄ 深圳市區</div>
+              <div class="text-brand-blue font-bold text-lg mt-1">
+                HK$ 800 起
+              </div>
+            </div>
+            <div class="bg-white p-4 rounded-lg shadow-sm">
+              <div class="font-bold text-brand-dark">香港 ⇄ 廣州市區</div>
+              <div class="text-brand-blue font-bold text-lg mt-1">
+                HK$ 1,800 起
+              </div>
+            </div>
+            <div class="bg-white p-4 rounded-lg shadow-sm">
+              <div class="font-bold text-brand-dark">香港 ⇄ 澳門市區</div>
+              <div class="text-brand-blue font-bold text-lg mt-1">
+                HK$ 1,500 起
+              </div>
+            </div>
+          </div>
+          <div class="mt-8">
+            <a href="#contact" class="text-brand-blue font-bold hover:underline"
+              >獲取您的專屬報價 &rarr;</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients / Trust Section (Micro-banner slideshow) -->
+    <section
+      id="clients"
+      class="py-12 bg-white border-t border-b border-gray-100 overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 text-center">
+        <h2 class="text-sm font-bold tracking-widest text-brand-gray uppercase">
+          長期合作企業信任背書
+        </h2>
+      </div>
+      <!-- Infinite Marquee -->
+      <div class="flex justify-content overflow-hidden relative w-full">
+        <div class="flex justify-center">
+          <div
+            class="flex whitespace-nowrap animate-[marquee_25s_linear_infinite]"
+          >
+            <!-- Duplicated sets for infinite effect -->
+            <div class="flex items-center gap-12 px-6">
+              <!-- <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Disney_wordmark.svg/512px-Disney_wordmark.svg.png"
+              alt="Client Logo 1"
+              class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+            /> -->
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
+                alt="Client Logo 2"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              />
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/512px-IBM_logo.svg.png"
+                alt="Client Logo 3"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              />
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
+                alt="Client Logo 4"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              />
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
+                alt="Client Logo 5"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              />
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
+                alt="Client Logo 6"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              />
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
+                alt="Client Logo 2"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              />
+               <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
+                alt="Client Logo 2"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              /> <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png"
+                alt="Client Logo 2"
+                class="h-8 object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-brand-sky/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <!-- H2: Sub-Entity -->
+          <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark mb-6">
+            真實用戶評價
+          </h2>
+          <p class="direct-answer text-left mx-auto max-w-2xl text-brand-gray">
+            安心出行多年來服務無數香港市民與企業客戶，憑藉守時、專業及安全的服務原則，累積了大量真實的五星口碑與長期的合作關係。
+          </p>
+        </div>
+
+        <!-- 2-3 Column Blocks of Screenshots -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Mock Screenshot Card 1 -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:scale-[1.03] transition duration-300 transform cursor-pointer"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold"
+              >
+                陳先生
+              </div>
+              <div>
+                <div class="font-bold text-brand-dark">商務出行客戶</div>
+                <div class="text-yellow-400 text-sm">
+                  <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i
+                  ><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i
+                  ><i class="ph-fill ph-star"></i>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
+            >
+              <div class="absolute -top-3 left-6 text-2xl text-gray-300">
+                <i class="ph-fill ph-quotes"></i>
+              </div>
+              <p class="text-sm text-brand-dark mt-2">
+                「司機非常準時，車廂乾淨無異味。這次帶客去深圳開會，過關十分順利，客戶也很滿意。下次一定再找你們。」
+              </p>
+            </div>
+          </div>
+
+          <!-- Mock Screenshot Card 2 -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:scale-[1.03] transition duration-300 transform cursor-pointer"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold"
+              >
+                李太
+              </div>
+              <div>
+                <div class="font-bold text-brand-dark">家庭旅遊客戶</div>
+                <div class="text-yellow-400 text-sm">
+                  <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i
+                  ><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i
+                  ><i class="ph-fill ph-star"></i>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
+            >
+              <div class="absolute -top-3 left-6 text-2xl text-gray-300">
+                <i class="ph-fill ph-quotes"></i>
+              </div>
+              <p class="text-sm text-brand-dark mt-2">
+                「一家大細去澳門玩，有老人家又有BB車，包車真係方便好多！司機好有禮貌幫手搬行李，駕駛技術好定，BB全程瞓得好冧。」
+              </p>
+            </div>
+          </div>
+
+          <!-- Mock Screenshot Card 3 -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:scale-[1.03] transition duration-300 transform cursor-pointer"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold"
+              >
+                張小姐
+              </div>
+              <div>
+                <div class="font-bold text-brand-dark">企業活動統籌</div>
+                <div class="text-yellow-400 text-sm">
+                  <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i
+                  ><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i
+                  ><i class="ph-fill ph-star"></i>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-gray-50 p-4 rounded-xl border border-gray-100 relative"
+            >
+              <div class="absolute -top-3 left-6 text-2xl text-gray-300">
+                <i class="ph-fill ph-quotes"></i>
+              </div>
+              <p class="text-sm text-brand-dark mt-2">
+                「上星期公司搞活動要租兩部45座大巴去廣州。客服覆機好快，安排靈活，價錢公道，最緊要係冇甩底，非常可靠！」
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row gap-16 items-center">
+          <div class="lg:w-1/2">
+            <!-- H2: Sub-Entity -->
+            <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark mb-6">
+              關於安心出行
+            </h2>
+            <p class="direct-answer text-brand-gray">
+              我們是一間專注於粵港澳大灣區跨境接送的專業車隊。憑藉多年的路面經驗，我們熟悉各個口岸路線，致力為香港市民及企業提供靈活、守時的點對點接送服務。
+            </p>
+
+            <div class="space-y-6 mt-8">
+              <div class="flex gap-4">
+                <div
+                  class="w-12 h-12 rounded-full bg-brand-sky text-brand-blue flex items-center justify-center shrink-0 text-2xl"
+                >
+                  <i class="ph-fill ph-clock-countdown"></i>
+                </div>
+                <div>
+                  <h4 class="text-xl font-bold text-brand-dark mb-2">
+                    守時可靠
+                  </h4>
+                  <p class="text-brand-gray text-sm">
+                    我們深知時間對商務及旅遊人士的重要性。司機均會提前到達指定地點等候，確保您的行程絕不延誤。
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <div
+                  class="w-12 h-12 rounded-full bg-brand-sky text-brand-blue flex items-center justify-center shrink-0 text-2xl"
+                >
+                  <i class="ph-fill ph-map-pin-line"></i>
+                </div>
+                <div>
+                  <h4 class="text-xl font-bold text-brand-dark mb-2">
+                    跨境熟路
+                  </h4>
+                  <p class="text-brand-gray text-sm">
+                    旗下車隊配備中港兩地牌，司機經驗豐富，熟悉各大口岸通關流程及大灣區各市交通網絡。
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <div
+                  class="w-12 h-12 rounded-full bg-brand-sky text-brand-blue flex items-center justify-center shrink-0 text-2xl"
+                >
+                  <i class="ph-fill ph-handshake"></i>
+                </div>
+                <div>
+                  <h4 class="text-xl font-bold text-brand-dark mb-2">
+                    安排靈活
+                  </h4>
+                  <p class="text-brand-gray text-sm">
+                    無論是深夜接機、臨時更改行程，還是特殊車型需求，我們的客服團隊都會盡力為您彈性調配。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:w-1/2 relative">
+            <div
+              class="absolute inset-0 bg-brand-blue rounded-3xl transform translate-x-4 translate-y-4 opacity-10"
+            ></div>
+            <img
+              src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=2070&auto=format&fit=crop"
+              alt="專業司機服務"
+              class="rounded-3xl shadow-xl relative z-10 w-full h-auto object-cover aspect-video"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (AEO Optimized with HTML5 Details) -->
+    <section id="faq" class="py-24 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <!-- H2: Sub-Entity -->
+          <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark mb-6">
+            常見問題 (Q&A)
+          </h2>
+          <p class="direct-answer text-left mx-auto text-brand-gray">
+            為了讓您更快了解我們的服務細節，我們整理了客戶最常詢問的跨境接送問題。如果您有其他特殊需求，歡迎隨時聯絡我們的客服團隊。
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <!-- FAQ Item 1 -->
+          <details
+            class="group bg-white rounded-xl border border-gray-200 overflow-hidden"
+            open
+          >
+            <summary
+              class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-brand-dark hover:bg-gray-50 transition"
+            >
+              <h3 class="text-lg">安心出行提供哪些地區的接送服務？</h3>
+              <span class="transition group-open:rotate-180 text-brand-blue">
+                <i class="ph-bold ph-caret-down"></i>
+              </span>
+            </summary>
+            <div
+              class="text-brand-gray text-sm p-6 pt-0 leading-relaxed border-t border-gray-100"
+            >
+              我們主要提供香港往返深圳、澳門及廣東省各主要城市（如廣州、東莞、珠海、中山等）的點對點接送服務。機場接送則覆蓋香港國際機場、深圳寶安機場、廣州白雲機場及澳門國際機場。
+            </div>
+          </details>
+
+          <!-- FAQ Item 2 -->
+          <details
+            class="group bg-white rounded-xl border border-gray-200 overflow-hidden"
+          >
+            <summary
+              class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-brand-dark hover:bg-gray-50 transition"
+            >
+              <h3 class="text-lg">是否可以安排大型團體的大巴接送？</h3>
+              <span class="transition group-open:rotate-180 text-brand-blue">
+                <i class="ph-bold ph-caret-down"></i>
+              </span>
+            </summary>
+            <div
+              class="text-brand-gray text-sm p-6 pt-0 leading-relaxed border-t border-gray-100"
+            >
+              絕對可以。我們備有多種座位數量的大巴（如24座、28座、45座等），專為企業活動、旅行團及大型家族出行提供跨境大巴接送服務。建議提前預約以確保車型供應。
+            </div>
+          </details>
+
+          <!-- FAQ Item 3 -->
+          <details
+            class="group bg-white rounded-xl border border-gray-200 overflow-hidden"
+          >
+            <summary
+              class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-brand-dark hover:bg-gray-50 transition"
+            >
+              <h3 class="text-lg">航班延誤會收取額外等候費用嗎？</h3>
+              <span class="transition group-open:rotate-180 text-brand-blue">
+                <i class="ph-bold ph-caret-down"></i>
+              </span>
+            </summary>
+            <div
+              class="text-brand-gray text-sm p-6 pt-0 leading-relaxed border-t border-gray-100"
+            >
+              機場接機服務包含免費航班延誤等候。司機會根據實際航班降落時間安排接機，請在預約時提供準確的航班編號。
+            </div>
+          </details>
+
+          <!-- FAQ Item 4 -->
+          <details
+            class="group bg-white rounded-xl border border-gray-200 overflow-hidden"
+          >
+            <summary
+              class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-brand-dark hover:bg-gray-50 transition"
+            >
+              <h3 class="text-lg">如何付款？需要付訂金嗎？</h3>
+              <span class="transition group-open:rotate-180 text-brand-blue">
+                <i class="ph-bold ph-caret-down"></i>
+              </span>
+            </summary>
+            <div
+              class="text-brand-gray text-sm p-6 pt-0 leading-relaxed border-t border-gray-100"
+            >
+              我們接受多種付款方式，包括現金、PayMe、FPS轉數快、WeChat
+              Pay及支付寶。一般預約不需要付訂金，但大型活動大巴包車或特定節假日可能需要預付部分訂金，詳情請與客服確認。
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-brand-sky rounded-3xl p-8 md:p-16 flex flex-col md:flex-row gap-12 items-center justify-between shadow-lg"
+        >
+          <div class="md:w-3/5">
+            <!-- H2: Sub-Entity -->
+            <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark mb-6">
+              準備好預約您的行程了嗎？
+            </h2>
+            <p class="text-brand-gray mb-8 text-lg">
+              我們的客服團隊隨時準備為您提供最優質的報價與行程建議。請選擇您最方便的聯絡方式與我們聯繫。
+            </p>
+
+            <div class="space-y-4 mb-8">
+              <a
+                href="tel:+85212345678"
+                class="flex items-center gap-4 text-brand-dark hover:text-brand-blue transition group"
+              >
+                <div
+                  class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm group-hover:shadow-md transition"
+                >
+                  <i class="ph-fill ph-phone-call text-xl text-brand-blue"></i>
+                </div>
+                <span class="text-xl font-bold">+852 1234 5678</span>
+              </a>
+
+              <a
+                href="https://wa.me/85212345678"
+                target="_blank"
+                class="flex items-center gap-4 text-brand-dark hover:text-green-600 transition group"
+              >
+                <div
+                  class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm group-hover:shadow-md transition"
+                >
+                  <i
+                    class="ph-fill ph-whatsapp-logo text-xl text-green-500"
+                  ></i>
+                </div>
+                <span class="text-xl font-bold">WhatsApp 查詢</span>
+              </a>
+
+              <div
+                class="flex items-center gap-4 text-brand-dark group cursor-default"
+              >
+                <div
+                  class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm"
+                >
+                  <i class="ph-fill ph-wechat-logo text-xl text-green-500"></i>
+                </div>
+                <span class="text-xl font-bold"
+                  >WeChat ID: anxinchuxing_hk</span
+                >
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <a
+                href="https://wa.me/85212345678"
+                target="_blank"
+                class="bg-green-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-green-600 transition shadow-lg w-full sm:w-auto text-center flex items-center justify-center gap-2"
+              >
+                <i class="ph-fill ph-whatsapp-logo"></i> 歡迎 WhatsApp 聯絡
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="md:w-2/5 flex flex-col items-center justify-center bg-white p-8 rounded-2xl shadow-sm border border-gray-100"
+          >
+            <h4
+              class="text-lg font-bold text-brand-dark mb-4 flex items-center gap-2"
+            >
+              <i class="ph-fill ph-wechat-logo text-green-500 text-2xl"></i>
+              掃碼添加微信客服
+            </h4>
+            <!-- WeChat QR Code Placeholder (Rendered safely via CSS/SVG to avoid broken links) -->
+            <div
+              class="w-48 h-48 bg-gray-100 border-2 border-dashed border-gray-300 rounded-xl flex items-center justify-center p-4"
+            >
+              <svg
+                class="w-full h-full text-gray-400"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <rect x="7" y="7" width="3" height="3"></rect>
+                <rect x="14" y="7" width="3" height="3"></rect>
+                <rect x="7" y="14" width="3" height="3"></rect>
+                <rect x="14" y="14" width="3" height="3"></rect>
+              </svg>
+            </div>
+            <p class="text-sm text-brand-gray mt-4 text-center">
+              掃描上方 QR Code <br />或搜尋 WeChat ID 加入
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white py-12 border-t border-gray-800">
+      <div
+        class="w-full px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6"
+      >
+        <div class="flex items-center gap-2">
+          <div
+            class="w-8 h-8 bg-brand-blue rounded-lg flex items-center justify-center text-white font-bold shadow-lg"
+          >
+              <img src="public/img/logo.png" alt="logo" class="w-[60px] h-[60pxobject-fit">
+          </div>
+          <span class="font-bold text-xl tracking-tight">安心出行</span>
+        </div>
+        <p class="text-gray-400 text-sm text-center md:text-left">
+          &copy; 2026 安心出行 Anxin Chuxing. All rights reserved.
+          粵港澳跨境接送。
+        </p>
+        <div class="flex gap-4 text-gray-400">
+          <a href="#" class="hover:text-white transition text-xl"
+            ><i class="ph-fill ph-facebook-logo"></i
+          ></a>
+          <a href="#" class="hover:text-white transition text-xl"
+            ><i class="ph-fill ph-instagram-logo"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky Conversion: Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/85212345678"
+      target="_blank"
+      class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl hover:bg-green-600 transition transform hover:scale-110 animate-float-wa"
+      aria-label="WhatsApp Contact"
+    >
+      <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
